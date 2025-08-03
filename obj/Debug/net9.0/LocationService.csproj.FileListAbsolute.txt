@@ -1,0 +1,7 @@
+C:\Users\M.Torabi\source\repos\LocationService\LocationService\obj\Debug\net9.0\LocationService.csproj.AssemblyReference.cache
+C:\Users\M.Torabi\source\repos\LocationService\LocationService\obj\Debug\net9.0\LocationService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\M.Torabi\source\repos\LocationService\LocationService\obj\Debug\net9.0\LocationService.AssemblyInfoInputs.cache
+C:\Users\M.Torabi\source\repos\LocationService\LocationService\obj\Debug\net9.0\LocationService.AssemblyInfo.cs
+C:\Users\M.Torabi\source\repos\LocationService\LocationService\obj\Debug\net9.0\LocationService.csproj.CoreCompileInputs.cache
+C:\Users\M.Torabi\source\repos\LocationService\LocationService\obj\Debug\net9.0\LocationService.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\M.Torabi\source\repos\LocationService\LocationService\obj\Debug\net9.0\LocationService.MvcApplicationPartsAssemblyInfo.cache
